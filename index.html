@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>websitekamu - Jasa Pembuatan Website Elegan & Profesional</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        gold: {
+                            400: '#d4af37',
+                            500: '#c5a028',
+                            600: '#a6851c',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-stone-50 text-stone-800 antialiased selection:bg-amber-600 selection:text-white">
+
+    <!-- Navbar -->
+    <nav class="sticky top-0 z-50 bg-stone-950/95 backdrop-blur-md border-b border-stone-800 shadow-lg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logo -->
+                <a href="#" class="flex items-center space-x-2">
+                    <div class="w-10 h-10 bg-gradient-to-br from-amber-300 via-amber-500 to-amber-700 rounded-xl flex items-center justify-center text-stone-950 shadow-md">
+                        <i class="fa-solid fa-crown text-lg"></i>
+                    </div>
+                    <div>
+                        <span class="font-bold text-lg text-white tracking-wide block leading-tight">websitekamu</span>
+                        <span class="text-[10px] font-semibold tracking-[0.2em] text-amber-400 uppercase block">Elegant Web Studio</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#beranda" class="text-sm font-medium text-stone-300 hover:text-amber-400 transition">Beranda</a>
+                    <a href="#layanan" class="text-sm font-medium text-stone-300 hover:text-amber-400 transition">Layanan</a>
+                    <a href="#harga" class="text-sm font-medium text-stone-300 hover:text-amber-400 transition">Harga</a>
+                    <a href="#portofolio" class="text-sm font-medium text-stone-300 hover:text-amber-400 transition">Portofolio</a>
+                    <a href="#konsultasi" class="bg-amber-500 hover:bg-amber-400 text-stone-950 text-sm font-bold px-5 py-2.5 rounded-full shadow-md transition flex items-center gap-2">
+                        <i class="fa-brands fa-whatsapp text-lg"></i> Pesan Sekarang
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <div class="md:hidden">
+                    <button id="mobile-menu-btn" class="p-2 rounded-lg text-stone-300 hover:bg-stone-800 focus:outline-none">
+                        <i class="fa-solid fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu Dropdown -->
+        <div id="mobile-menu" class="hidden md:hidden bg-stone-950 border-t border-stone-800 px-4 pt-2 pb-4 space-y-2 shadow-lg">
+            <a href="#beranda" class="block px-3 py-2 rounded-lg text-base font-medium text-stone-200 hover:bg-stone-900 hover:text-amber-400">Beranda</a>
+            <a href="#layanan" class="block px-3 py-2 rounded-lg text-base font-medium text-stone-200 hover:bg-stone-900 hover:text-amber-400">Layanan</a>
+            <a href="#harga" class="block px-3 py-2 rounded-lg text-base font-medium text-stone-200 hover:bg-stone-900 hover:text-amber-400">Harga</a>
+            <a href="#portofolio" class="block px-3 py-2 rounded-lg text-base font-medium text-stone-200 hover:bg-stone-900 hover:text-amber-400">Portofolio</a>
+            <a href="#konsultasi" class="mt-2 w-full bg-amber-500 text-stone-950 text-center font-bold px-4 py-3 rounded-xl flex items-center justify-center gap-2">
+                <i class="fa-brands fa-whatsapp text-lg"></i> Pesan Sekarang
+            </a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="beranda" class="relative bg-gradient-to-b from-stone-950 via-stone-900 to-stone-950 text-white overflow-hidden">
+        <div class="absolute inset-0 opacity-15 bg-[radial-gradient(#d4af37_1px,transparent_1px)] [background-size:28px_28px]"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 lg:py-28 relative z-10 text-center">
+            <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-amber-500/15 border border-amber-400/30 text-amber-300 text-xs font-semibold tracking-widest uppercase mb-6">
+                <i class="fa-solid fa-gem"></i> Promo Spesial • Cuma Rp 100.000
+            </div>
+            <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-tight tracking-tight mb-6 max-w-4xl mx-auto">
+                Tampil Elegan & Profesional Bersama <span class="text-transparent bg-clip-text bg-gradient-to-r from-amber-200 via-amber-400 to-amber-600">websitekamu</span>
+            </h1>
+            <p class="text-stone-300 text-base sm:text-lg mb-10 max-w-2xl mx-auto leading-relaxed">
+                Miliki website berkelas, cepat, dan responsif di semua perangkat dengan harga super terjangkau hanya <strong>Rp 100.000</strong>. Siap terhubung langsung ke WhatsApp bisnis Anda.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="#konsultasi" class="bg-gradient-to-r from-amber-400 to-amber-600 hover:from-amber-300 hover:to-amber-500 text-stone-950 font-bold px-8 py-4 rounded-xl shadow-lg shadow-amber-500/20 transition transform hover:-translate-y-0.5 flex items-center justify-center gap-2 text-base">
+                    <i class="fa-brands fa-whatsapp text-xl"></i> Buat Website Rp 100rb
+                </a>
+                <a href="#harga" class="bg-white/5 hover:bg-white/10 border border-stone-700 text-stone-200 font-semibold px-8 py-4 rounded-xl transition flex items-center justify-center gap-2 text-base">
+                    Lihat Detail Paket <i class="fa-solid fa-arrow-down text-sm"></i>
+                </a>
+            </div>
+            <!-- Trust Badges -->
+            <div class="mt-12 pt-8 border-t border-stone-800 flex flex-wrap justify-center gap-6 sm:gap-10 text-xs sm:text-sm text-stone-400">
+                <div class="flex items-center gap-2"><i class="fa-solid fa-mobile-screen-button text-amber-400 text-lg"></i> 100% Mobile Friendly</div>
+                <div class="flex items-center gap-2"><i class="fa-solid fa-bolt text-amber-400 text-lg"></i> Pengerjaan Cepat</div>
+                <div class="flex items-center gap-2"><i class="fa-solid fa-headset text-amber-400 text-lg"></i> Gratis Konsultasi</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Layanan Section -->
+    <section id="layanan" class="py-16 lg:py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-amber-600 font-bold text-sm uppercase tracking-widest">Layanan Kami</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-stone-900 mt-2 mb-4">Jenis Website yang Kami Buat</h2>
+                <p class="text-stone-600 text-base sm:text-lg">Desain elegan yang disesuaikan dengan identitas dan target pasar bisnis Anda.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-stone-50 p-8 rounded-2xl border border-stone-200 hover:border-amber-400 hover:shadow-lg transition">
+                    <div class="w-12 h-12 bg-stone-900 text-amber-400 rounded-xl flex items-center justify-center text-2xl mb-5">
+                        <i class="fa-solid fa-bullseye"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-stone-900 mb-3">Landing Page Promosi</h3>
+                    <p class="text-stone-600 text-sm leading-relaxed">Cocok untuk jualan produk tunggal, herbal, properti, atau jasa. Dilengkapi tombol order langsung ke WhatsApp.</p>
+                </div>
+
+                <div class="bg-stone-50 p-8 rounded-2xl border border-stone-200 hover:border-amber-400 hover:shadow-lg transition">
+                    <div class="w-12 h-12 bg-stone-900 text-amber-400 rounded-xl flex items-center justify-center text-2xl mb-5">
+                        <i class="fa-solid fa-store"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-stone-900 mb-3">Toko Online / Katalog</h3>
+                    <p class="text-stone-600 text-sm leading-relaxed">Tampilkan banyak produk secara rapi lengkap dengan harga, deskripsi, dan formulir pemesanan pelanggan otomatis.</p>
+                </div>
+
+                <div class="bg-stone-50 p-8 rounded-2xl border border-stone-200 hover:border-amber-400 hover:shadow-lg transition">
+                    <div class="w-12 h-12 bg-stone-900 text-amber-400 rounded-xl flex items-center justify-center text-2xl mb-5">
+                        <i class="fa-solid fa-building"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-stone-900 mb-3">Company Profile</h3>
+                    <p class="text-stone-600 text-sm leading-relaxed">Tingkatkan kredibilitas perusahaan, sekolah, yayasan, atau UMKM Anda dengan tampilan website yang elegan.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Paket Harga Section -->
+    <section id="harga" class="py-16 lg:py-24 bg-stone-950 text-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <span class="text-amber-400 font-bold text-sm uppercase tracking-widest">Satu Harga Spesial</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-white mt-2 mb-4">Paket Pembuatan Website</h2>
+                <p class="text-stone-400 text-base sm:text-lg">Harga hemat, transparan, dan tanpa biaya tersembunyi.</p>
+            </div>
+
+            <!-- Single Elegant Pricing Card -->
+            <div class="bg-stone-900 rounded-3xl p-8 sm:p-10 border-2 border-amber-500/70 shadow-2xl relative max-w-xl mx-auto text-center">
+                <span class="absolute -top-3.5 left-1/2 -translate-x-1/2 bg-gradient-to-r from-amber-400 to-amber-600 text-stone-950 text-xs font-extrabold px-5 py-1 rounded-full uppercase tracking-widest shadow">Promo Terbaik</span>
+                <h3 class="text-2xl font-bold text-white mt-2">Paket Website Elegan</h3>
+                <p class="text-sm text-stone-400 mt-1 mb-6">Cocok untuk UMKM, Toko Online, Jasa, maupun Landing Page</p>
+                <div class="mb-8">
+                    <span class="text-sm text-stone-500 line-through block mb-1">Harga Normal Rp 350.000</span>
+                    <span class="text-5xl font-extrabold text-amber-400">Rp 100.000</span>
+                    <span class="text-sm text-stone-400"> / sekali bayar</span>
+                </div>
+                <ul class="space-y-3.5 text-sm text-stone-300 mb-8 text-left max-w-sm mx-auto">
+                    <li class="flex items-center gap-3"><i class="fa-solid fa-check text-amber-400"></i> Desain Elegan & Modern</li>
+                    <li class="flex items-center gap-3"><i class="fa-solid fa-check text-amber-400"></i> 100% Responsif (Rapi di HP & Laptop)</li>
+                    <li class="flex items-center gap-3"><i class="fa-solid fa-check text-amber-400"></i> Tombol & Form Order Langsung ke WhatsApp</li>
+                    <li class="flex items-center gap-3"><i class="fa-solid fa-check text-amber-400"></i> Katalog Produk & Info Layanan Lengkap</li>
+                    <li class="flex items-center gap-3"><i class="fa-solid fa-check text-amber-400"></i> Gratis Revisi & Bantuan Konsultasi</li>
+                </ul>
+                <button type="button" onclick="pilihPaket('Paket Website Elegan (Rp 100.000)')" class="w-full bg-gradient-to-r from-amber-400 to-amber-600 hover:from-amber-300 hover:to-amber-500 text-stone-950 font-bold py-4 rounded-xl shadow-lg transition text-base">
+                    Pesan Sekarang - Rp 100.000
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portofolio Section -->
+    <section id="portofolio" class="py-16 lg:py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-amber-600 font-bold text-sm uppercase tracking-widest">Portofolio</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-stone-900 mt-2 mb-4">Contoh Proyek Terbaru</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="rounded-2xl overflow-hidden border border-stone-200 shadow-sm hover:shadow-lg transition">
+                    <img src="https://placehold.co/600x400/1c1917/d4af37?text=Toko+Herbal%0ABritish+Propolis" alt="Portofolio Toko Herbal" class="w-full h-48 object-cover">
+                    <div class="p-5">
+                        <span class="text-xs font-semibold text-amber-600 uppercase tracking-wider">Landing Page & Order Form</span>
+                        <h3 class="text-lg font-bold text-stone-900 mt-1">Toko Herbal British Propolis</h3>
+                        <p class="text-sm text-stone-600 mt-2">Website katalog produk herbal dengan formulir pemesanan otomatis ke WhatsApp.</p>
+                    </div>
+                </div>
+
+                <div class="rounded-2xl overflow-hidden border border-stone-200 shadow-sm hover:shadow-lg transition">
+                    <img src="https://placehold.co/600x400/0c0a09/f59e0b?text=Company+Profile%0AKontraktor+Maju" alt="Portofolio Company Profile" class="w-full h-48 object-cover">
+                    <div class="p-5">
+                        <span class="text-xs font-semibold text-amber-600 uppercase tracking-wider">Company Profile</span>
+                        <h3 class="text-lg font-bold text-stone-900 mt-1">PT Karya Mandiri Konstruksi</h3>
+                        <p class="text-sm text-stone-600 mt-2">Profil perusahaan kontraktor lengkap dengan galeri proyek dan halaman kontak.</p>
+                    </div>
+                </div>
+
+                <div class="rounded-2xl overflow-hidden border border-stone-200 shadow-sm hover:shadow-lg transition">
+                    <img src="https://placehold.co/600x400/292524/fcd34d?text=Katalog+Fashion%0AButik+Muslimah" alt="Portofolio Toko Fashion" class="w-full h-48 object-cover">
+                    <div class="p-5">
+                        <span class="text-xs font-semibold text-amber-600 uppercase tracking-wider">Toko Online</span>
+                        <h3 class="text-lg font-bold text-stone-900 mt-1">Nayya Butik Muslimah</h3>
+                        <p class="text-sm text-stone-600 mt-2">Katalog busana muslim modern yang nyaman dibuka dan dipesan lewat smartphone.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Form Konsultasi & Pemesanan Section -->
+    <section id="konsultasi" class="py-16 lg:py-24 bg-stone-100 border-t border-stone-200">
+        <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-white rounded-3xl shadow-xl border border-stone-200 p-6 sm:p-10">
+                <div class="text-center mb-8">
+                    <span class="text-amber-600 font-bold text-sm uppercase tracking-widest">Mulai Sekarang</span>
+                    <h2 class="text-2xl sm:text-3xl font-extrabold text-stone-900 mt-1 mb-2">Form Pemesanan Website</h2>
+                    <p class="text-stone-600 text-sm">Ceritakan website yang ingin Anda buat. Kami akan segera merespons melalui WhatsApp (0831-8898-3364).</p>
+                </div>
+
+                <form id="order-form" class="space-y-5">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                        <div>
+                            <label for="nama" class="block text-sm font-semibold text-stone-700 mb-1.5">Nama Lengkap <span class="text-rose-500">*</span></label>
+                            <input type="text" id="nama" required placeholder="Contoh: Andi Pratama" class="w-full px-4 py-3 rounded-xl border border-stone-300 focus:border-amber-500 focus:ring-2 focus:ring-amber-200 outline-none transition text-sm">
+                        </div>
+                        <div>
+                            <label for="bisnis" class="block text-sm font-semibold text-stone-700 mb-1.5">Nama Usaha / Bisnis <span class="text-rose-500">*</span></label>
+                            <input type="text" id="bisnis" required placeholder="Contoh: Toko Kue Lezat" class="w-full px-4 py-3 rounded-xl border border-stone-300 focus:border-amber-500 focus:ring-2 focus:ring-amber-200 outline-none transition text-sm">
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                        <div>
+                            <label for="wa" class="block text-sm font-semibold text-stone-700 mb-1.5">No. WhatsApp Anda <span class="text-rose-500">*</span></label>
+                            <input type="tel" id="wa" required placeholder="Contoh: 081234567890" class="w-full px-4 py-3 rounded-xl border border-stone-300 focus:border-amber-500 focus:ring-2 focus:ring-amber-200 outline-none transition text-sm">
+                        </div>
+                        <div>
+                            <label for="paket" class="block text-sm font-semibold text-stone-700 mb-1.5">Pilihan Paket <span class="text-rose-500">*</span></label>
+                            <select id="paket" required class="w-full px-4 py-3 rounded-xl border border-stone-300 focus:border-amber-500 focus:ring-2 focus:ring-amber-200 outline-none transition text-sm bg-white">
+                                <option value="Paket Website Elegan (Rp 100.000)">Paket Website Elegan - Rp 100.000</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div>
+                        <label for="deskripsi" class="block text-sm font-semibold text-stone-700 mb-1.5">Gambaran Website / Catatan Tambahan <span class="text-rose-500">*</span></label>
+                        <textarea id="deskripsi" rows="3" required placeholder="Contoh: Saya mau buat web jualan produk fashion dengan warna dominan hitam & emas..." class="w-full px-4 py-3 rounded-xl border border-stone-300 focus:border-amber-500 focus:ring-2 focus:ring-amber-200 outline-none transition text-sm"></textarea>
+                    </div>
+
+                    <button type="submit" class="w-full bg-stone-900 hover:bg-stone-800 text-amber-400 font-bold py-4 rounded-xl shadow-lg hover:shadow-xl transition flex items-center justify-center gap-2 text-base border border-amber-500/40">
+                        <i class="fa-brands fa-whatsapp text-2xl"></i> Kirim Pesanan ke WhatsApp
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-stone-950 text-white py-12 border-t border-stone-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <p class="font-bold text-2xl tracking-wide text-amber-400 mb-2">websitekamu</p>
+            <p class="text-stone-400 text-sm mb-6">Jasa Pembuatan Website Elegan & Profesional — Harga Spesial Rp 100.000.</p>
+            <a href="https://wa.me/6283188983364?text=Halo%20Admin%20websitekamu,%20saya%20ingin%20tanya%20jasa%20pembuatan%20website%20Rp%20100.000." target="_blank" class="inline-flex items-center gap-2 bg-amber-500 hover:bg-amber-400 text-stone-950 font-bold px-6 py-3 rounded-full transition">
+                <i class="fa-brands fa-whatsapp text-xl"></i> 0831-8898-3364
+            </a>
+            <div class="mt-10 pt-6 border-t border-stone-800 text-xs text-stone-500">
+                &copy; 2026 websitekamu. Seluruh Hak Cipta Dilindungi.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/6283188983364?text=Halo%20Admin%20websitekamu,%20saya%20tertarik%20dengan%20jasa%20pembuatan%20website%20Rp%20100.000." target="_blank" aria-label="Chat WhatsApp" class="fixed bottom-6 right-6 z-50 bg-green-500 hover:bg-green-600 text-white w-14 h-14 rounded-full shadow-2xl flex items-center justify-center text-3xl transition transform hover:scale-110">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <script>
+        // Toggle Menu Mobile
+        const menuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Pilih paket dan scroll otomatis ke formulir
+        function pilihPaket(namaPaket) {
+            document.getElementById('paket').value = namaPaket;
+            document.getElementById('konsultasi').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        // Kirim form konsultasi ke WhatsApp
+        document.getElementById('order-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const nama = document.getElementById('nama').value.trim();
+            const bisnis = document.getElementById('bisnis').value.trim();
+            const wa = document.getElementById('wa').value.trim();
+            const paket = document.getElementById('paket').value;
+            const deskripsi = document.getElementById('deskripsi').value.trim();
+
+            const pesan = `Halo Admin websitekamu, saya ingin pesan pembuatan website:%0A%0A` +
+                `- Nama: ${encodeURIComponent(nama)}%0A` +
+                `- Nama Usaha: ${encodeURIComponent(bisnis)}%0A` +
+                `- No. WA: ${encodeURIComponent(wa)}%0A` +
+                `- Paket Pilihan: ${encodeURIComponent(paket)}%0A` +
+                `- Gambaran/Catatan: ${encodeURIComponent(deskripsi)}%0A%0A` +
+                `Mohon info lebih lanjut & estimasi pengerjaannya. Terima kasih!`;
+
+            window.open(`https://wa.me/6283188983364?text=${pesan}`, '_blank');
+        });
+    </script>
+</body>
+</html>
